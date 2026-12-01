@@ -1,4 +1,10 @@
 # --- General ---
+/backend-dotnet/bin/
+/backend-dotnet/obj/
+/backend-dotnet/data/
+/hooks-dotnet/bin/
+/hooks-dotnet/obj/
+/release/
 .DS_Store
 .AppleDouble
 .LSOverride
